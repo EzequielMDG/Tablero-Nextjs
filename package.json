@@ -1,0 +1,39 @@
+{
+  "name": "assan-nextjs-tailwindcss4",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "@radix-ui/react-navigation-menu": "^1.2.14",
+    "@tailwindcss/typography": "^0.5.19",
+    "bootstrap": "^5.3.8",
+    "clsx": "^2.1.1",
+    "glightbox": "^3.3.1",
+    "gsap": "^3.14.2",
+    "isotope-layout": "^3.0.6",
+    "next": "^16.2.1",
+    "postcss": "^8.5.8",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-select": "^5.10.2",
+    "swiper": "^12.1.2",
+    "tailwind-merge": "^3.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.1",
+    "@types/isotope-layout": "^3.0.15",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6",
+    "tailwindcss": "^4.2.1",
+    "typescript": "^5"
+  }
+}
