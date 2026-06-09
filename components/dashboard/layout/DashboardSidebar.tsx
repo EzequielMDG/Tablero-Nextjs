@@ -115,11 +115,11 @@ export default function DashboardSidebar() {
               <NavLink href="/dashboard/widgets" icon="tabler--wand" label={<><span className="sidebar-text">Widgets</span><span className="text-sm px-1 py-0.5 rounded-md bg-success-500 text-white ms-auto">30+</span></>} />
 
               <SectionTitle label="Apps" />
-              <NavLink href="/dashboard/inbox" icon="tabler--inbox" label={<span className="sidebar-text flex-grow flex justify-between items-center">Inbox <span className="size-2 block rounded-full bg-primary-500" /></span>} />
-              <NavLink href="/dashboard/chat" icon="tabler--message" label="Chat" />
-              <NavLink href="/dashboard/projects" icon="tabler--folders" label="Projects" />
-              <NavLink href="/dashboard/tasks" icon="tabler--subtask" label="Tasks" />
-              <NavLink href="/dashboard/calendar" icon="tabler--calendar-month" label="Calendar" />
+              <NavLink href="/apps/inbox" icon="tabler--inbox" label={<span className="sidebar-text flex-grow flex justify-between items-center">Inbox <span className="size-2 block rounded-full bg-primary-500" /></span>} />
+              <NavLink href="/apps/chat" icon="tabler--message" label="Chat" />
+              <NavLink href="/apps/projects" icon="tabler--folders" label="Projects" />
+              <NavLink href="/apps/tasks" icon="tabler--subtask" label="Tasks" />
+              <NavLink href="/apps/calendar" icon="tabler--calendar-month" label="Calendar" />
 
               <SectionTitle label="Pages" />
               <CollapseNav id="ui-pages" icon="tabler--file-description" label="Pages" activePaths={["/signin", "/signup"]}>
