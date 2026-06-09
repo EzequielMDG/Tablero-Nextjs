@@ -13,9 +13,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <BootstrapLoader />
-      <body className="leading-relaxed text-base text-zinc-900 dark:text-white dark:bg-black">
+    <html lang="en" className="h-full">
+      <body className="h-full">
+        <BootstrapLoader />
         {children}
       </body>
     </html>

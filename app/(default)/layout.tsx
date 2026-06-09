@@ -13,7 +13,7 @@ export default function DefaultLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className={`${dmSans.variable} font-default min-h-screen`}>
+    <div className={`${dmSans.variable} font-default min-h-screen leading-relaxed text-base text-zinc-900 dark:text-white dark:bg-black`}>
       <HeaderDefault />
       <div className="min-h-screen">
         <GSAPProvider>

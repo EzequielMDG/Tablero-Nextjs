@@ -9,11 +9,20 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@fullcalendar/core": "^6.1.20",
+    "@fullcalendar/daygrid": "^6.1.20",
+    "@fullcalendar/interaction": "^6.1.20",
+    "@iconify-json/carbon": "^1.2.23",
+    "@iconify-json/tabler": "^1.2.35",
+    "@iconify/tailwind4": "^1.2.3",
     "@phosphor-icons/react": "^2.1.10",
     "@radix-ui/react-navigation-menu": "^1.2.14",
     "@tailwindcss/typography": "^0.5.19",
+    "apexcharts": "^5.14.0",
     "bootstrap": "^5.3.8",
     "clsx": "^2.1.1",
+    "dragula": "^3.7.3",
+    "flatpickr": "^4.6.13",
     "glightbox": "^3.3.1",
     "gsap": "^3.14.2",
     "isotope-layout": "^3.0.6",
@@ -23,7 +32,8 @@
     "react-dom": "19.2.3",
     "react-select": "^5.10.2",
     "swiper": "^12.1.2",
-    "tailwind-merge": "^3.5.0"
+    "tailwind-merge": "^3.5.0",
+    "tom-select": "^2.6.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.2.1",

@@ -2,6 +2,8 @@
 
 # dependencies
 /node_modules
+admin-dashboard-tailwindcss/node_modules
+admin-dashboard-tailwindcss/package-lock.json
 /.pnp
 .pnp.*
 .yarn/*
