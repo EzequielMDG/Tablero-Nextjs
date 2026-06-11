@@ -120,6 +120,7 @@ export default function DashboardSidebar() {
               <NavLink href="/apps/projects" icon="tabler--folders" label="Projects" />
               <NavLink href="/apps/tasks" icon="tabler--subtask" label="Tasks" />
               <NavLink href="/apps/calendar" icon="tabler--calendar-month" label="Calendar" />
+              <NavLink href="/tablero" icon="tabler--building-community" label="Tablero Registral" />
 
               <SectionTitle label="Pages" />
               <CollapseNav id="ui-pages" icon="tabler--file-description" label="Pages" activePaths={["/signin", "/signup"]}>
