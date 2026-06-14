@@ -14,52 +14,57 @@ export default function TableroKpis({ data }: Props) {
   const pctIrr = total ? Math.round(irr / total * 100) : 0
   const pctReg = total ? Math.round(reg / total * 100) : 0
 
-  const base = 'shadow-card border rounded-lg p-4'
-  const normal = `${base} border-gray-200 dark:border-gray-900 bg-white dark:bg-gray-900`
-  const danger = `${base} border-danger-200 dark:border-danger-900 bg-danger-50 dark:bg-danger-950/30`
-
   return (
-    <div className="grid grid-cols-2 md:grid-cols-5 gap-3 mb-4">
-      <div className={normal}>
-        <p className="text-xs font-medium uppercase tracking-wide text-gray-400 dark:text-gray-500 mb-1">
-          Total relevadas
-        </p>
-        <p className="text-2xl font-semibold tabular-nums">{total}</p>
-        <p className="text-xs text-gray-400 dark:text-gray-500 mt-1">entidades</p>
+    <div className="grid grid-cols-2 md:grid-cols-5 gap-3 mb-4"> 
+
+      <div className="flex p-4 shadow-card border border-gray-200 dark:border-gray-900 overflow-hidden bg-white dark:bg-gray-900 rounded-lg flex-col h-full">
+        <div className="flex items-center flex-wrap -mx-2">
+          <div className="w-2/4 px-2">
+            <p className="mb-2">Total relevadas</p>
+            <h5 className="text-2xl mb-1 font-semibold">{total}</h5>
+            <span className="flex text-sm items-center text-success-500">entidades</span>
+          </div> 
+        </div>
       </div>
 
-      <div className={normal}>
-        <p className="text-xs font-medium uppercase tracking-wide text-gray-400 dark:text-gray-500 mb-1">
-          Localidades
-        </p>
-        <p className="text-2xl font-semibold tabular-nums">{locs}</p>
-        <p className="text-xs text-gray-400 dark:text-gray-500 mt-1">analizadas</p>
-      </div>
+      <div className="flex p-4 shadow-card border border-gray-200 dark:border-gray-900 overflow-hidden bg-white dark:bg-gray-900 rounded-lg flex-col h-full">
+        <div className="flex items-center flex-wrap -mx-2">
+          <div className="w-2/4 px-2">
+            <p className="mb-2">Localidades</p>
+            <h5 className="text-2xl mb-1 font-semibold">{locs}</h5>
+            <span className="flex text-sm items-center text-success-500">analizadas</span>
+          </div> 
+        </div>
+      </div> 
 
-      <div className={danger}>
-        <p className="text-xs font-medium uppercase tracking-wide text-danger-700 dark:text-danger-400 mb-1">
-          ⚠ Irregulares
-        </p>
-        <p className="text-2xl font-semibold tabular-nums text-danger-600 dark:text-danger-400">{irr}</p>
-        <p className="text-xs text-danger-400 dark:text-danger-500 mt-1">{pctIrr}% del total</p>
-      </div>
+      <div className="flex p-4 shadow-card border border-gray-200 dark:border-gray-900 overflow-hidden bg-white dark:bg-gray-900 rounded-lg flex-col h-full">
+        <div className="flex items-center flex-wrap -mx-2">
+          <div className="w-2/4 px-2">
+            <p className="mb-2">Irregulares</p>
+            <h5 className="text-2xl mb-1 font-semibold">{irr}</h5>
+            <span className="flex text-sm items-center text-danger-500">{pctIrr}% del total</span>
+          </div> 
+        </div>
+      </div> 
 
-      <div className={normal}>
-        <p className="text-xs font-medium uppercase tracking-wide text-gray-400 dark:text-gray-500 mb-1">
-          Regulares
-        </p>
-        <p className="text-2xl font-semibold tabular-nums">{reg}</p>
-        <p className="text-xs text-gray-400 dark:text-gray-500 mt-1">{pctReg}% del total</p>
-      </div>
+      <div className="flex p-4 shadow-card border border-gray-200 dark:border-gray-900 overflow-hidden bg-white dark:bg-gray-900 rounded-lg flex-col h-full">
+        <div className="flex items-center flex-wrap -mx-2">
+          <div className="w-2/4 px-2">
+            <p className="mb-2">Regulares</p>
+            <h5 className="text-2xl mb-1 font-semibold">{reg}</h5>
+            <span className="flex text-sm items-center text-success-500">{pctReg}% del total</span>
+          </div> 
+        </div>
+      </div>  
 
-      <div className={normal}>
-        <p className="text-xs font-medium uppercase tracking-wide text-gray-400 dark:text-gray-500 mb-1">
-          Intervenidas + Trámite
-        </p>
-        <p className="text-2xl font-semibold tabular-nums">{inv + tra}</p>
-        <p className="text-xs text-gray-400 dark:text-gray-500 mt-1">
-          {inv} interv. / {tra} trám.
-        </p>
+      <div className="flex p-4 shadow-card border border-gray-200 dark:border-gray-900 overflow-hidden bg-white dark:bg-gray-900 rounded-lg flex-col h-full">
+        <div className="flex items-center flex-wrap -mx-2">
+          <div className="w-3/4 px-2">
+            <p className="mb-2">Intervenidas + Trámite</p>
+            <h5 className="text-2xl mb-1 font-semibold">{inv + tra}</h5>
+            <span className="flex text-sm items-center text-success-500">{inv} intervenidas / {tra} en trámite</span>
+          </div> 
+        </div>
       </div>
     </div>
   )

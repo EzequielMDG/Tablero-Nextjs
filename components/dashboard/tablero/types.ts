@@ -15,19 +15,24 @@ export interface LocalidadStats {
   total: number
 }
 
-export const SITUACIONES: Situacion[] = ['IRREGULAR', 'INTERVENIDA', 'EN TRAMITE', 'REGULAR']
+export const SITUACIONES: Situacion[] = [
+  'IRREGULAR',
+  'INTERVENIDA',
+  'EN TRAMITE',
+  'REGULAR',
+]
 
 export const COLORS: Record<Situacion, string> = {
-  REGULAR:      '#2D7A3A',
-  IRREGULAR:    '#C0392B',
-  INTERVENIDA:  '#5B3FA8',
-  'EN TRAMITE': '#1B5FA8',
+  REGULAR: '#22c55e',      // success-500
+  IRREGULAR: '#f97316',    // warning-500
+  INTERVENIDA: '#3b82f6',  // info-500
+  'EN TRAMITE': '#6366f1', // primary-500
 }
 
 export const LABELS: Record<Situacion, string> = {
-  REGULAR:      'Regular',
-  IRREGULAR:    'Irregular',
-  INTERVENIDA:  'Intervenida',
+  REGULAR: 'Regular',
+  IRREGULAR: 'Irregular',
+  INTERVENIDA: 'Intervenida',
   'EN TRAMITE': 'En trámite',
 }
 
@@ -41,5 +46,10 @@ export function normalize(str: string): string {
 }
 
 export function isSituacion(s: string): s is Situacion {
-  return ['REGULAR', 'IRREGULAR', 'INTERVENIDA', 'EN TRAMITE'].includes(s)
+  return [
+    'REGULAR',
+    'IRREGULAR',
+    'INTERVENIDA',
+    'EN TRAMITE',
+  ].includes(s)
 }

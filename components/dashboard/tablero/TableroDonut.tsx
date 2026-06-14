@@ -60,7 +60,7 @@ export default function TableroDonut({ data }: Props) {
             <div key={s} className="flex items-center justify-between text-xs">
               <span className="flex items-center gap-2 text-gray-700 dark:text-gray-300">
                 <span
-                  className="w-2.5 h-2.5 rounded-full flex-shrink-0"
+                  className="w-2.5 h-2.5 rounded-full shrink-0"
                   style={{ background: COLORS[s as Situacion] }}
                 />
                 {LABELS[s as Situacion]}

@@ -80,7 +80,7 @@ export default function EcommerceDashboard() {
   };
 
   const deviceAcquisitionOptions = {
-    series: [60, 25, 15],
+    series: [40, 55, 5],
     chart: { type: "donut" as const, fontFamily: "inherit" },
     legend: { show: false },
     colors: [colors.primary, colors.info, colors.warning],

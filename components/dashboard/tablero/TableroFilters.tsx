@@ -19,16 +19,13 @@ export default function TableroFilters({
 
   return (
     <div className="flex flex-wrap items-center gap-2 mb-4">
-      <span className="text-xs font-medium uppercase tracking-wide text-gray-400 dark:text-gray-500">
-        Filtrar por:
-      </span>
 
       <select
         className="form-input py-1.5 px-3 text-xs rounded-lg"
         value={filterLoc}
         onChange={e => onLocChange(e.target.value)}
       >
-        <option value="">Todas las localidades</option>
+        <option value="">Filtrar por localidad</option>
         {localidades.map(l => <option key={l}>{l}</option>)}
       </select>
 
@@ -37,7 +34,7 @@ export default function TableroFilters({
         value={filterSit}
         onChange={e => onSitChange(e.target.value)}
       >
-        <option value="">Todas las situaciones</option>
+        <option value="">Filtrar por situación</option>
         {sits.map(s => (
           <option key={s} value={s}>{LABELS[s]}</option>
         ))}
